@@ -338,7 +338,7 @@ def eliminar_hv(id):
         cursor.close()
         conec.close()
         return {"mensaje": "No se encontró la hoja de vida"}, 404
-
+    
     cursor.execute("DELETE FROM hojas_vida WHERE id=%s", (id,))
     conec.commit()
 
